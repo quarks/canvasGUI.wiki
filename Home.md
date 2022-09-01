@@ -1,3 +1,8 @@
 # Welcome to canvasGUI
 ## What it is! 
 canvasGUI provides an on-canvas GUI environment created for the [p5.js](https://p5js.org/) library. Unlike other GUI libraries that connect the sketch to UI elements on the web page canvasGUI's controls that appear on the actual canvas element making it an ideal choice if you want to share your sketches with others on sites such as [OpenProcessing](https://openprocessing.org)
+## Where an I see examples
+There are a couple of sketches that use canvasGUI which I share on my [OpenProcessing account](https://openprocessing.org/user/1623/?o=5&view=sketches#sketches) they are
+* Middle Earth
+* GUI 3D demo
+
