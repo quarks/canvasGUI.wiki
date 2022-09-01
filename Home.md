@@ -6,5 +6,5 @@ There are a couple of sketches on my [OpenProcessing account](https://openproces
 * Middle Earth
 * GUI 3D demo
 
-_always use the source code from this repository as I might not always update it on OpenProcessing_
+_always use the library code from this repository as I might not always update it on OpenProcessing_
 
