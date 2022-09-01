@@ -1,3 +1,3 @@
 # Welcome to canvasGUI
-## About 
-canvasGUI provides an on-canvas GUI environment created specifically for [p5.js](https://p5js.org/) library. It provides a set of GUI controls that appear on the actual canvas element of a web page.
+## What it is! 
+canvasGUI provides an on-canvas GUI environment created for the [p5.js](https://p5js.org/) library. Unlike other GUI libraries that connect the sketch to UI elements on the web page canvasGUI's controls that appear on the actual canvas element making it an ideal choice if you want to share your sketches with others on sites such as [OpenProcessing](https://openprocessing.org)
