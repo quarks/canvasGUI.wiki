@@ -14,6 +14,6 @@ If you haven't done this then do it now.
 * paste the code into the PDE tab with Ctrl+V or Cmd+V
 
 Your PDE should look this -
-
+![PDE with canvasGUI](http://lagers.org.uk/canvasgui/images/gitwiki_pde_01.png)
  
 <img href="http://lagers.org.uk/canvasgui/images/gitwiki_pde_01.png"></img>
