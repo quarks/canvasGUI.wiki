@@ -17,6 +17,6 @@ Your PDE should look this -
 
 ![gitwiki_pde_01](https://user-images.githubusercontent.com/1048291/188272382-25409487-d1a2-4abe-9677-eba633b6743e.png)
 
-You should never makes code changes in the `gui.min` tab. If you accidentally alter the code simply copy and paste the library source as you did before.
+You should never make code changes in the `gui.min` tab. If you accidentally alter the code simply copy and paste the library source as you did before.
 
  
