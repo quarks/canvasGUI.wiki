@@ -5,5 +5,5 @@
   * [Part 2](<My first sketch using canvasGUI (part 2)>)
 
 **RESOURCES**
-* [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html) :eyes:
-* [API reference](http://www.lagers.org.uk/canvasgui/ref/modules.html) :eyes:
+* [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html)     :eyes:
+* [API reference](http://www.lagers.org.uk/canvasgui/ref/modules.html)     :eyes:
