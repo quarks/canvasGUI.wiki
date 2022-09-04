@@ -5,7 +5,7 @@ canvasGUI provides an on-canvas GUI environment created for the [p5.js](https://
 There are a couple of canvasGUI sketches on my [OpenProcessing account](https://openprocessing.org/user/1623/?o=5&view=sketches#sketches) they are -
 * Middle Earth
 * GUI 3D demo
-I am sure there will be more to follow
+I am sure there will be more to follow :smile:
 
 _always use the library code from this repository as I might not always update it on OpenProcessing_
 ## How do I find out more?
