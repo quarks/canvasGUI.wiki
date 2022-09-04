@@ -1,7 +1,6 @@
 Index to guides
 * [Introduction](Home)
-* [Creating my first sketch](My First Sketch)
-
+* Creating my first sketch
 ** [Part 1](<My first sketch using canvasGUI (part 2)>)
 
 
