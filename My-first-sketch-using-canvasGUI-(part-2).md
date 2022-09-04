@@ -4,7 +4,7 @@ Using the sketch `My1stGUI` created earlier we will add some code so that is rea
 let gui;
 
 function setup() {
-  let p5canvas = createCanvas(600, 400);
+  let p5canvas = createCanvas(400, 300);
   // Create the GUI controller for this canvas
   gui = GUI.get(p5canvas);
 }
