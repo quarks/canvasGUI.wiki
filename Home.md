@@ -10,3 +10,5 @@ I am sure there will be more to follow :smiley:
 _always use the library code from this repository as I might not always update it on OpenProcessing_
 ## How do I find out more?
 Use the INDEX on the right hand pane to find guides to using canvasGUI and other useful resources such as the canvasGUI [website](http://www.lagers.org.uk/canvasgui/) and [API reference](http://www.lagers.org.uk/canvasgui/ref/modules/).
+## What do I do now?
+The next step is to create your first sketch. Follow the links in the INDEX and have fun :grin:
