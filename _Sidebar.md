@@ -1,6 +1,6 @@
 Index to guides
 * [Introduction](Home)
-* [My first sketch](part 1)
+* [Creating my first sketch](My First Sketch)
 
 
 * [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html)
