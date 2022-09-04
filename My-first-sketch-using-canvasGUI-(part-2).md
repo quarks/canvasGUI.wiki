@@ -56,7 +56,7 @@ function setup() {
   let p5canvas = createCanvas(400, 300);
   // Create the GUI controller for this canvas
   gui = GUI.get(p5canvas);
-  gui.button('btn1', 50, 10, 200, 26).text('Click me!')
+  gui.button('btn1', 50, 10, 200, 26).text('Click me!').scheme('green')
     .setAction((info) => {
     r = round(random(128, 255));
     g = round(random(128, 255));
