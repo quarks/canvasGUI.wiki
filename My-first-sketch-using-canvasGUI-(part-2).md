@@ -58,9 +58,9 @@ function setup() {
   gui = GUI.get(p5canvas);
   gui.button('btn1', 50, 10, 200, 26).text('Click me!').scheme('green')
     .setAction((info) => {
-    r = round(random(128, 255));
-    g = round(random(128, 255));
-    b = round(random(128, 255));
+      r = round(random(128, 255));
+      g = round(random(128, 255));
+      b = round(random(128, 255));
   }
   );
 }
