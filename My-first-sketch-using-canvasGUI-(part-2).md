@@ -4,7 +4,7 @@ Using the sketch `My1stGUI` created earlier we will add some code so that is rea
 let gui;
 
 function setup() {
-  let p5canvas = createCanvas(400, 300);
+  let p5canvas = createCanvas(400, 180);
   // Create the GUI controller for this canvas
   gui = GUI.get(p5canvas);
 }
@@ -53,7 +53,7 @@ let r = 255, g = 200, b = 200;
 let gui;
 
 function setup() {
-  let p5canvas = createCanvas(400, 300);
+  let p5canvas = createCanvas(400, 180);
   // Create the GUI controller for this canvas
   gui = GUI.get(p5canvas);
   gui.button('btn1', 50, 10, 200, 26).text('Click me!').scheme('green')
@@ -70,7 +70,7 @@ function draw() {
   background(240);
   fill(r, g, b);
   stroke(0);
-  rect(50, 50, width - 100, height - 100);
+  rect(50, 50, width - 100, height - 80);
   pop();
   gui.draw();
 }
