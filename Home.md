@@ -1,4 +1,5 @@
 # Welcome to canvasGUI
+_**IMPORTANT: canvasGUI only responds to mouse and keyboard events. It will not work with touch screens.**_
 ## What is canvasGUI? 
 canvasGUI provides an on-canvas GUI environment created for the [p5.js](https://p5js.org/) library. Unlike other GUI libraries that connect the sketch to UI elements on the web page, canvasGUI's controls appear on the actual canvas element. This makes it an ideal choice if you want to share your sketches on sites such as [OpenProcessing](https://openprocessing.org)
 ## Where can I see canvasGUI in action?
