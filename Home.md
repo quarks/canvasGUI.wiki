@@ -1,5 +1,19 @@
 # Welcome to canvasGUI
-_**IMPORTANT: canvasGUI only responds to mouse and keyboard events. It will not work with touch screens.**_
+## Using canvasGUI in your own webpages? 
+To use canvasGUI in your own webpage add the following code to the HTML in your webpage
+```html
+  <script language="javascript" type="text/javascript"
+    src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI@1.0.0/dist/lib/gui.min.js">
+  </script>
+```
+replacing 1.0.0 with the library version number you wish to use.
+
+If you don't include a version number, the latest available version will be used i.e.
+```html
+  <script language="javascript" type="text/javascript"
+    src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI/dist/lib/gui.min.js">
+  </script>
+```
 ## What is canvasGUI? 
 canvasGUI provides an on-canvas GUI environment created for the [p5.js](https://p5js.org/) library. Unlike other GUI libraries that connect the sketch to UI elements on the web page, canvasGUI's controls appear on the actual canvas element. This makes it an ideal choice if you want to share your sketches on sites such as [OpenProcessing](https://openprocessing.org)
 ## Where can I see canvasGUI in action?
