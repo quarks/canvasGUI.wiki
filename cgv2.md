@@ -32,3 +32,6 @@ gui.disable()
 gui.enable()
 ```
 apart from that sketch written using canvasGUI v1 will work with v2, inheriting the new benefits.
+
+### p5js web editor and canvasGUI
+The release of canvasGUI v2 is supported with a new [account dedicated to canvasGUI](https://editor.p5js.org/canvasgui/sketches) on the p5js web editor. It has many annotated sketches demonstrating most of the library controls and features.
