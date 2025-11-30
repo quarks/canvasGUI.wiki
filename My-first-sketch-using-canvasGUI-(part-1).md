@@ -7,10 +7,10 @@ If you haven't done this then do it now.
 Add one of the following links to your index.html file
 ```html
   <script language="javascript" type="text/javascript"
-    src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI@1.0.0/dist/lib/gui.min.js">
+    src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI@2.0.0/dist/lib/gui.min.js">
   </script>
 ```
-replacing 1.0.0 with the library version number you wish to use.
+replacing 2.0.0 with the library version number you wish to use.
 
 If you don't include a version number, the latest available version will be used i.e.
 ```html
