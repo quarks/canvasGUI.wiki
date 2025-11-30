@@ -1,6 +1,6 @@
 **INDEX**
 * [Introduction](Home)
-* [canvasGUI v2](cg 2)
+* [canvasGUI v2](cgv2)
 * **Creating my first sketch**
   * [Part 1](<My first sketch using canvasGUI (part 1)>)
   * [Part 2](<My first sketch using canvasGUI (part 2)>)
