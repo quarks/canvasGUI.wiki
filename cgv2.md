@@ -15,7 +15,9 @@ If you have used canvasGUI 1.1.1 before you will feel right at home with V2 beca
 * draggable control panels
 
 ## API changes between V1 and V2
-The most significant change is in the code to create the gui controller. V2 requires all gui controllers are 'named' so that a sketch can have multiple independent guis and the statement
+The most significant change is in the code to create the gui controller. V2 requires all gui controllers are 'named' so that a sketch can have multiple independent guis.
+
+The statement
 ```javascript 
 gui = createGUI(name, canvas)
 ```
