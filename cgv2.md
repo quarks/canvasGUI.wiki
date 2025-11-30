@@ -21,7 +21,7 @@ The statement
 ```javascript 
 gui = createGUI(name, canvas)
 ```
-is the recommended way to create the gui controller. The V1 version `gui = GUI.get(canvas)` is deprecated but still works because a random name is generated.
+follows p5js object creation conventions (e.g. createCanvas, createVector...) and is the recommended way to create a GUI controller. The V1 version `gui = GUI.get(canvas)` is deprecated but still works because a random name is generated.
 
 The methods
 ```js
@@ -33,7 +33,7 @@ are replaced with
 gui.disable()
 gui.enable()
 ```
-apart from that sketch written using canvasGUI v1 will work with v2, inheriting the new benefits.
+apart from that a sketch written using canvasGUI v1 will work with v2, inheriting the new benefits.
 
 ### p5js web editor and canvasGUI
 The release of canvasGUI v2 is supported with a new [account dedicated to canvasGUI](https://editor.p5js.org/canvasgui/sketches) on the p5js web editor. It has many annotated sketches demonstrating most of the library controls and features.
