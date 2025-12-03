@@ -21,15 +21,22 @@ The statement
 ```javascript 
 gui = createGUI(name, canvas)
 ```
-follows p5js object creation conventions (e.g. createCanvas, createVector...) and is the recommended way to create a GUI controller. The V1 version `gui = GUI.get(canvas)` is deprecated but still works because a random name is generated.
+follows p5js object creation conventions (e.g. createCanvas, createVector...) and is the recommended way to create a GUI controller. 
 
-The methods
-```js
+Version 1 version provided two methods for creating GUIs
+```javascript
+gui = GUI.get(canvas)
+gui = GUI.getNamed(name, canvas)
+```
+they both are still present in V2 and are deprecated and should be changed to use the `gui = createGUI(name, canvas)` method.
+
+The two methods have been removed in V2
+```javascript
 gui.stopEventHandling()
 gui.startEventHandling()
 ```
-are replaced with 
-```js
+and should be replaced replaced with 
+```javascript
 gui.disable()
 gui.enable()
 ```
