@@ -8,5 +8,6 @@
 
 
 **RESOURCES**
-* [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html)     :eyes:
-* [API reference](http://www.lagers.org.uk/canvasgui/ref/index.html)     :eyes:
+* [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html) 
+* [API reference](http://www.lagers.org.uk/canvasgui/ref/index.html) 
+* [p5js canvasGUI examples](https://editor.p5js.org/canvasgui/sketches)
