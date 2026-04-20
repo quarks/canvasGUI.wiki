@@ -17,7 +17,7 @@ If you don't include a version number, the latest available version will be used
 ### _**canvasGUI V3 code is 100% native JavaScript so has no code dependencies**_
 
 ## What is canvasGUI? 
-canvasGUI enables the user to create a GUI (Graphical User Environment) directly on an HTML canvas element. 
+canvasGUI enables the user to create a GUI (Graphical User Interface) directly on an HTML canvas element. 
 
 Originally created as a library for p5js, canvasGUI used p5js in its code base. Version 3 still works well as a p5js library but is no longer dependent on p5js so can be used in any JavaScript application.
 
