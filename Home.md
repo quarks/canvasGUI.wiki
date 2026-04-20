@@ -1,5 +1,6 @@
 # Welcome to canvasGUI
-### ======= Version 3 is 100% native JavaScript and has no dependencies =======
+### ===   _**canvasGUI V3 code is 100% native JavaScript and has no code dependencies**_   ===
+
 ## Using canvasGUI in your own webpages? 
 To use canvasGUI in your own webpage add the following code to the HTML in your webpage
 ```html
@@ -14,7 +15,6 @@ If you don't include a version number, the latest available version will be used
   </script>
 ```
 
-### _**canvasGUI V3 code is 100% native JavaScript so has no code dependencies**_
 
 ## What is canvasGUI? 
 canvasGUI enables the user to create a GUI (Graphical User Interface) directly on an HTML canvas element. 
