@@ -21,14 +21,13 @@ canvasGUI enables the user to create a GUI (Graphical User Interface) directly o
 
 Originally created as a library for p5js, canvasGUI used p5js in its code base. Version 3 still works well as a p5js library but is no longer dependent on p5js so can be used in any JavaScript application.
 
-
 For p5js users upgrading from V2 will find V3 easy to use because it is almost 100% backwardly compatible. The only significant difference is how the GUI controller object is created but creating the controls is the same. Despite this V3 is a **major** upgrade introducing several new controls and extending the configuration options of existing controls.
 
-
 ## How do I find out more?
-Use the INDEX on the right hand pane to find guides to using canvasGUI and other useful resources such as the canvasGUI [website](http://www.lagers.org.uk/canvasgui/) and [API reference](http://www.lagers.org.uk/canvasgui/ref/index.html).
+For more information about using canvasGUI please look at
+* canvasGUI [website](http://www.lagers.org.uk/canvasgui) for detailed coverage of this library, its controls and usage.
+* canvasGUI [API reference](http://www.lagers.org.uk/canvasgui/ref/)
 
-The release of canvasGUI v2 is supported with a new [account dedicated to canvasGUI](https://editor.p5js.org/canvasgui/sketches) on the p5js web editor. It has many annotated sketches demonstrating most of the library controls and features.
+Additional guides covering aspects of the API and controls are in the *Guides* folder. In particular this [guide](https://github.com/quarks/canvasGUI/blob/main/Guides/Getting%20Started.pdf) will get you on the first steps to using canvasGUI.
 
-## What do I do now?
-The next step is to create your first sketch. Follow the links in the INDEX and have fun :grin:
+There are many exercises demonstrating using canvasGUI with and without p5js. The p5js examples can be found in an [account dedicated to canvasGUI](https://editor.p5js.org/canvasgui/sketches) on the p5js web editor. This is a great place to see canvasGUI in action and if you create you own p5js web editor they can be copied to it so you edit and experiment with the code.
