@@ -10,8 +10,7 @@ replacing 3.0.0 with the library version number you wish to use.
 
 If you don't include a version number, the latest available version will be used i.e.
 ```html
-  <script language="javascript" type="text/javascript"
-    src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI/dist/lib/gui.min.js">
+  <script src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI/dist/lib/gui.min.js">
   </script>
 ```
 
