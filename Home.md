@@ -1,5 +1,5 @@
 # Welcome to canvasGUI
-### ===   _**canvasGUI V3 code is 100% native JavaScript and has no code dependencies**_   ===
+### ===   _**canvasGUI V3 code has no code dependencies**_   ===
 
 ## Using canvasGUI in your own webpages? 
 To use canvasGUI in your own webpage add the following code to the HTML in your webpage
