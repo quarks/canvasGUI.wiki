@@ -4,7 +4,7 @@
 ## Using canvasGUI in your own webpages? 
 To use canvasGUI in your own webpage add the following code to the HTML in your webpage
 ```html
-  <script src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI@3.0.0/dist/lib/gui.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/quarks/canvasGUI@3.1.0/dist/lib/gui.min.js"></script>
 ```
 replacing 3.0.0 with the library version number you wish to use.
 
