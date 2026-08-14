@@ -1,4 +1,7 @@
+### 3.2.0
+The checkbox control has a new method, `setSelected(boolen)` to simplify changing the control's state programmatically.
 
+The frameset control (`CvsFrameSet` class) introduced to enable single and groups of controls to be 'framed'.
 
 ### 3.1.1
 Viewer control now automatically calculates the minimum scale to ensure the image(s) fill the entire viewer control.
