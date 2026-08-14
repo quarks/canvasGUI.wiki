@@ -6,7 +6,7 @@
 * [Textfields](https://github.com/quarks/canvasGUI/blob/main/Guides/Textfields.pdf)
 * [Tagged Text for Poster](https://github.com/quarks/canvasGUI/blob/main/Guides/Tagged%20Text%20for%20Poster.pdf)
 
-**Versions**
+**VERSIONS**
 * [Changes between versions](https://github.com/quarks/canvasGUI/wiki/Version-Changes)
 
 **RESOURCES**
