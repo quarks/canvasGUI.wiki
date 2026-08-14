@@ -7,8 +7,7 @@
 * [Tagged Text for Poster](https://github.com/quarks/canvasGUI/blob/main/Guides/Tagged%20Text%20for%20Poster.pdf)
 
 **Versions**
-* [Changes between versions](Version Changes)
-[text](url)
+* [Changes between versions](https://github.com/quarks/canvasGUI/wiki/Version-Changes)
 
 **RESOURCES**
 * [Website for canvasGUI](http://www.lagers.org.uk/canvasgui/index.html) 
