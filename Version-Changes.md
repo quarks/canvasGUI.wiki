@@ -1,7 +1,7 @@
 ### 3.2.0
 The checkbox control has a new method, `setSelected(boolen)` to simplify changing the control's state programmatically.
 
-The frameset control (`CvsFrameSet` class) introduced to enable single and groups of controls to be 'framed'.
+Adds the frameset control (`CvsFrameSet` class) to enable groups of controls to be visually'framed'.
 
 ------------------------------
 
