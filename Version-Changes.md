@@ -3,6 +3,8 @@ The checkbox control has a new method, `setSelected(boolen)` to simplify changin
 
 Adds the frameset control (`CvsFrameSet` class) to enable groups of controls to be visually'framed'.
 
+Fixes bug in parent method of CvsPin
+
 ------------------------------
 
 ### 3.1.1
