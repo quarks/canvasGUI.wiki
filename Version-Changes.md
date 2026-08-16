@@ -1,7 +1,14 @@
 ### 3.2.0
-The checkbox control has a new method, `setSelected(boolen)` to simplify changing the control's state programmatically.
 
 Adds the frameset control (`CvsFrameSet` class) to enable groups of controls to be visually'framed'.
+
+The grid layout now includes the 'frame' method to create rrames that can be added to the frameset.
+
+Shortcut aliases 'C', 'B' and 'F' added for the 'cell', 'border' and 'frame' methods in grid layout.
+
+'config' method has been deprecated use the 'format' method instead.
+
+The checkbox control has a new method, `setSelected(boolen)` to simplify changing the control's state programmatically.
 
 Fixes bug in parent method of CvsPin
 
