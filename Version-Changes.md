@@ -19,7 +19,7 @@ Viewer control now automatically calculates the minimum scale to ensure the imag
 
 When scrolling the image in the viewer the user has a choice between the standard scrollbars on the right and bottom sides and a 2D scroll-pad in the bottom right corner.
 
-The slider control now has 2 new properties, `lowLimit` and `highLimit`
+The slider control now has 2 new read-only properties, `lowLimit` and `highLimit`
 
 ------------------------------
 
