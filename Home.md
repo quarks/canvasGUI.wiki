@@ -1,6 +1,6 @@
 # Welcome to canvasGUI V3
 
-### ===   Latest release is  3.2.1   ===
+### === Latest release is  version 3.2.1      ===
 
 ## Using canvasGUI in your own webpages? 
 To use a specific version of canvasGUI in your own webpage add the following code to the HTML in your webpage
